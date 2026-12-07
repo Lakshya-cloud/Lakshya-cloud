@@ -18,11 +18,11 @@
     <img src="https://img.shields.io/badge/GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
-  <!-- Uncomment and replace with your actual profile links when ready:
-  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+  <a href="https://leetcode.com/u/Lakshya073432/">
     <img src="https://img.shields.io/badge/LeetCode-2563EB?style=for-the-badge&logo=leetcode&logoColor=white"/>
   </a>
 
+  <!-- Uncomment and replace with your actual profile links when ready:
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/">
     <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -169,7 +169,6 @@ A Java-based user authentication system focused on verifying user identity and m
 
 ---
 
-<!-- Uncomment this section once you share your LeetCode username & DSA details:
 # 🧠 DSA Journey
 
 <p align="center">
@@ -189,7 +188,9 @@ A Java-based user authentication system focused on verifying user identity and m
 
 `Recursion` • `Trees` • `Graphs` • `Heaps`
 
-`Greedy` • `Backtracking` • `Dynamic Programming`
+`Greedy` • `Backtracking` • `Bit Manipulation`
+
+`Dynamic Programming` • `Tries`
 
 </div>
 
@@ -201,34 +202,33 @@ A Java-based user authentication system focused on verifying user identity and m
 
 ### 💻 My LeetCode Journey
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=baloo&ext=activity" width="500"/>
+<a href="https://leetcode.com/u/Lakshya073432/">
+  <img src="https://leetcard.jacoblin.cool/Lakshya073432?theme=dark&font=baloo&ext=activity" width="500"/>
 </a>
 
 <br><br>
 
 ### 🏆 Contest Rating
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=baloo&ext=contest" width="500"/>
+<a href="https://leetcode.com/u/Lakshya073432/">
+  <img src="https://leetcard.jacoblin.cool/Lakshya073432?theme=dark&font=baloo&ext=contest" width="500"/>
 </a>
 
 <br><br>
 
 ### 📊 Problem Solving Activity
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=baloo&ext=heatmap" width="700"/>
+<img src="https://leetcard.jacoblin.cool/Lakshya073432?theme=dark&font=baloo&ext=heatmap" width="700"/>
 
 <br><br>
 
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+<a href="https://leetcode.com/u/Lakshya073432/">
   <img src="https://img.shields.io/badge/View%20Full%20LeetCode%20Profile-2563EB?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 </div>
 
 ---
--->
 
 # 📊 GitHub Analytics
 
